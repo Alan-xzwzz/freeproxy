@@ -1,182 +1,14 @@
 {
-  "updated_at": "2026-12-11 22:56:48 UTC",
-  "count": 13349,
+  "updated_at": "2026-12-12 13:53:05 UTC",
+  "count": 13081,
   "data": [
     {
-      "ip": "109.199.119.160",
-      "port": 80,
-      "protocol": "Http",
-      "country": "DE",
-      "anonymity": "Elite",
-      "speed": 111
-    },
-    {
-      "ip": "134.209.29.120",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "GB",
-      "anonymity": "Elite",
-      "speed": 302
-    },
-    {
-      "ip": "134.209.29.120",
-      "port": 80,
-      "protocol": "Http",
-      "country": "GB",
-      "anonymity": "Elite",
-      "speed": 385
-    },
-    {
-      "ip": "138.68.60.8",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 403
-    },
-    {
-      "ip": "134.209.29.120",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "GB",
-      "anonymity": "Elite",
-      "speed": 414
-    },
-    {
-      "ip": "138.68.60.8",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 437
-    },
-    {
-      "ip": "134.249.128.111",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "UA",
-      "anonymity": "Elite",
-      "speed": 527
-    },
-    {
-      "ip": "139.59.1.14",
-      "port": 80,
-      "protocol": "Http",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 666
-    },
-    {
-      "ip": "139.59.1.14",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 722
-    },
-    {
-      "ip": "142.54.239.1",
-      "port": 4145,
-      "protocol": "Socks4",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 727
-    },
-    {
-      "ip": "128.199.202.122",
-      "port": 80,
-      "protocol": "Http",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 729
-    },
-    {
-      "ip": "142.54.231.38",
-      "port": 4145,
-      "protocol": "Socks4",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 762
-    },
-    {
-      "ip": "128.199.202.122",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 768
-    },
-    {
-      "ip": "139.162.78.109",
-      "port": 80,
-      "protocol": "Http",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 768
-    },
-    {
-      "ip": "139.162.78.109",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 779
-    },
-    {
-      "ip": "142.54.226.214",
+      "ip": "104.200.152.30",
       "port": 4145,
       "protocol": "Socks5",
       "country": "US",
       "anonymity": "Elite",
-      "speed": 788
-    },
-    {
-      "ip": "128.199.202.122",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 791
-    },
-    {
-      "ip": "139.162.78.109",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 792
-    },
-    {
-      "ip": "142.54.229.249",
-      "port": 4145,
-      "protocol": "Socks4, Socks5",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 793
-    },
-    {
-      "ip": "139.59.1.14",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 793
-    },
-    {
-      "ip": "107.181.168.145",
-      "port": 4145,
-      "protocol": "Socks4",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 809
-    },
-    {
-      "ip": "104.238.100.115",
-      "port": 45314,
-      "protocol": "Socks4",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 811
+      "speed": 818
     },
     {
       "ip": "103.231.78.36",
@@ -184,39 +16,7 @@
       "protocol": "Http",
       "country": "IN",
       "anonymity": "Elite",
-      "speed": 848
-    },
-    {
-      "ip": "108.131.152.118",
-      "port": 8103,
-      "protocol": "Socks5",
-      "country": "IE",
-      "anonymity": "Elite",
-      "speed": 868
-    },
-    {
-      "ip": "104.37.135.145",
-      "port": 4145,
-      "protocol": "Socks5",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 877
-    },
-    {
-      "ip": "103.63.190.72",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 894
-    },
-    {
-      "ip": "115.127.31.66",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 906
+      "speed": 854
     },
     {
       "ip": "104.200.135.46",
@@ -224,159 +24,23 @@
       "protocol": "Socks4",
       "country": "US",
       "anonymity": "Elite",
-      "speed": 907
+      "speed": 858
     },
     {
-      "ip": "103.216.51.2",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 909
-    },
-    {
-      "ip": "103.118.44.244",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 915
-    },
-    {
-      "ip": "142.54.228.193",
+      "ip": "104.37.135.145",
       "port": 4145,
       "protocol": "Socks5",
       "country": "US",
       "anonymity": "Elite",
-      "speed": 989
+      "speed": 868
     },
     {
-      "ip": "139.59.1.14",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 1008
-    },
-    {
-      "ip": "128.199.202.122",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 1108
-    },
-    {
-      "ip": "103.143.8.126",
-      "port": 51951,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 1225
-    },
-    {
-      "ip": "13.245.183.150",
-      "port": 35422,
+      "ip": "103.216.50.11",
+      "port": 8080,
       "protocol": "Http",
-      "country": "ZA",
+      "country": "KH",
       "anonymity": "Elite",
-      "speed": 1279
-    },
-    {
-      "ip": "134.209.29.120",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "GB",
-      "anonymity": "Elite",
-      "speed": 1289
-    },
-    {
-      "ip": "132.145.164.194",
-      "port": 2192,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 1304
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 20830,
-      "protocol": "Socks4",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 1320
-    },
-    {
-      "ip": "139.162.78.109",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 1327
-    },
-    {
-      "ip": "13.245.183.150",
-      "port": 11119,
-      "protocol": "Http",
-      "country": "ZA",
-      "anonymity": "Elite",
-      "speed": 1425
-    },
-    {
-      "ip": "113.53.91.26",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 1545
-    },
-    {
-      "ip": "103.149.75.82",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 1635
-    },
-    {
-      "ip": "13.245.183.150",
-      "port": 33333,
-      "protocol": "Socks4",
-      "country": "ZA",
-      "anonymity": "Elite",
-      "speed": 1674
-    },
-    {
-      "ip": "103.37.82.134",
-      "port": 39873,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 1691
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 6109,
-      "protocol": "Http",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 1705
-    },
-    {
-      "ip": "133.18.234.13",
-      "port": 80,
-      "protocol": "Http",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 1763
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 49080,
-      "protocol": "Socks4",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 1791
+      "speed": 896
     },
     {
       "ip": "103.51.223.133",
@@ -384,47 +48,39 @@
       "protocol": "Http",
       "country": "IN",
       "anonymity": "Elite",
-      "speed": 1819
+      "speed": 907
     },
     {
-      "ip": "109.72.109.214",
-      "port": 48293,
-      "protocol": "Socks4",
-      "country": "ME",
-      "anonymity": "Elite",
-      "speed": 1820
-    },
-    {
-      "ip": "108.137.124.195",
-      "port": 43554,
-      "protocol": "Socks5",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 1840
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 25264,
+      "ip": "103.63.190.72",
+      "port": 8080,
       "protocol": "Http",
-      "country": "SG",
+      "country": "KH",
       "anonymity": "Elite",
-      "speed": 1871
+      "speed": 922
     },
     {
-      "ip": "108.137.124.195",
-      "port": 8907,
+      "ip": "103.118.44.244",
+      "port": 8080,
       "protocol": "Http",
-      "country": "ID",
+      "country": "KH",
       "anonymity": "Elite",
-      "speed": 1920
+      "speed": 926
     },
     {
-      "ip": "118.91.175.146",
-      "port": 5678,
-      "protocol": "Socks4",
-      "country": "NP",
+      "ip": "103.216.51.2",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "KH",
       "anonymity": "Elite",
-      "speed": 1943
+      "speed": 930
+    },
+    {
+      "ip": "103.118.47.205",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "KH",
+      "anonymity": "Elite",
+      "speed": 952
     },
     {
       "ip": "103.65.237.92",
@@ -432,7 +88,23 @@
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 1956
+      "speed": 1507
+    },
+    {
+      "ip": "103.248.9.69",
+      "port": 80,
+      "protocol": "Socks4",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 1964
+    },
+    {
+      "ip": "103.10.99.110",
+      "port": 5678,
+      "protocol": "Socks4",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 1999
     },
     {
       "ip": "103.229.47.120",
@@ -440,47 +112,15 @@
       "protocol": "Socks4",
       "country": "BD",
       "anonymity": "Elite",
-      "speed": 2020
+      "speed": 2199
     },
     {
-      "ip": "13.239.253.213",
-      "port": 13631,
-      "protocol": "Http",
-      "country": "AU",
-      "anonymity": "Elite",
-      "speed": 2054
-    },
-    {
-      "ip": "103.154.113.243",
-      "port": 4153,
+      "ip": "103.148.201.74",
+      "port": 1089,
       "protocol": "Socks4",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 2061
-    },
-    {
-      "ip": "108.175.23.49",
-      "port": 13135,
-      "protocol": "Socks4",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 2087
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 25430,
-      "protocol": "Socks5",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 2108
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 5465,
-      "protocol": "Http",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 2130
+      "speed": 2269
     },
     {
       "ip": "105.27.180.194",
@@ -488,111 +128,159 @@
       "protocol": "Socks4",
       "country": "ZA",
       "anonymity": "Elite",
-      "speed": 2150
+      "speed": 2269
     },
     {
-      "ip": "121.200.60.122",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 2229
-    },
-    {
-      "ip": "13.209.65.136",
-      "port": 56352,
-      "protocol": "Socks4",
-      "country": "KR",
-      "anonymity": "Elite",
-      "speed": 2273
-    },
-    {
-      "ip": "103.40.122.194",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2276
-    },
-    {
-      "ip": "110.34.8.100",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "NP",
-      "anonymity": "Elite",
-      "speed": 2295
-    },
-    {
-      "ip": "125.25.57.57",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 2309
-    },
-    {
-      "ip": "13.239.253.213",
-      "port": 12458,
-      "protocol": "Http, Socks5",
-      "country": "AU",
-      "anonymity": "Elite",
-      "speed": 2331
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 2080,
+      "ip": "106.14.104.220",
+      "port": 28,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2372
+      "speed": 2391
     },
     {
-      "ip": "114.215.127.92",
-      "port": 20000,
+      "ip": "101.132.252.152",
+      "port": 1081,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2376
+      "speed": 2399
     },
     {
-      "ip": "114.215.127.92",
-      "port": 8123,
+      "ip": "106.15.137.41",
+      "port": 9090,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2377
+      "speed": 2404
     },
     {
-      "ip": "114.215.127.92",
+      "ip": "106.14.91.83",
+      "port": 3128,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2412
+    },
+    {
+      "ip": "106.14.91.83",
+      "port": 8081,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2413
+    },
+    {
+      "ip": "106.14.91.83",
+      "port": 443,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2417
+    },
+    {
+      "ip": "101.132.249.207",
+      "port": 8333,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2419
+    },
+    {
+      "ip": "101.132.248.7",
+      "port": 9080,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2420
+    },
+    {
+      "ip": "101.132.249.207",
+      "port": 3129,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2422
+    },
+    {
+      "ip": "106.14.91.83",
       "port": 6379,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2385
+      "speed": 2424
     },
     {
-      "ip": "114.215.127.92",
-      "port": 1080,
+      "ip": "103.102.142.98",
+      "port": 4145,
+      "protocol": "Socks4",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 2424
+    },
+    {
+      "ip": "106.14.91.83",
+      "port": 808,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2388
+      "speed": 2429
     },
     {
-      "ip": "106.14.104.220",
-      "port": 8443,
+      "ip": "101.132.249.207",
+      "port": 3128,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2393
+      "speed": 2451
     },
     {
-      "ip": "106.14.104.220",
-      "port": 5060,
+      "ip": "101.132.249.207",
+      "port": 8081,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2397
+      "speed": 2452
+    },
+    {
+      "ip": "106.14.91.83",
+      "port": 8008,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2459
+    },
+    {
+      "ip": "106.15.137.41",
+      "port": 6006,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2469
+    },
+    {
+      "ip": "101.132.252.152",
+      "port": 3129,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2472
+    },
+    {
+      "ip": "101.132.252.152",
+      "port": 9000,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2494
+    },
+    {
+      "ip": "106.15.137.41",
+      "port": 8123,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2502
     },
     {
       "ip": "106.14.91.83",
@@ -600,7 +288,31 @@
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2406
+      "speed": 2505
+    },
+    {
+      "ip": "106.14.91.83",
+      "port": 1337,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2540
+    },
+    {
+      "ip": "101.132.248.7",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2550
+    },
+    {
+      "ip": "1.4.195.114",
+      "port": 4145,
+      "protocol": "Socks4",
+      "country": "TH",
+      "anonymity": "Elite",
+      "speed": 2599
     },
     {
       "ip": "101.36.104.46",
@@ -608,823 +320,63 @@
       "protocol": "Socks5",
       "country": "JP",
       "anonymity": "Elite",
-      "speed": 2408
+      "speed": 2622
     },
     {
-      "ip": "106.14.91.83",
-      "port": 8008,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2412
-    },
-    {
-      "ip": "121.43.109.88",
+      "ip": "101.132.248.7",
       "port": 9000,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2414
+      "speed": 2626
     },
     {
-      "ip": "121.43.154.123",
-      "port": 1080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2418
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 6666,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2418
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 9095,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2420
-    },
-    {
-      "ip": "101.132.248.7",
-      "port": 8888,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2425
-    },
-    {
-      "ip": "101.132.248.7",
-      "port": 9080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2426
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 9080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2426
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 80,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2427
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 45,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2432
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 8082,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2435
-    },
-    {
-      "ip": "121.43.109.88",
-      "port": 8008,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2441
-    },
-    {
-      "ip": "103.76.190.37",
-      "port": 31756,
+      "ip": "103.48.181.189",
+      "port": 4145,
       "protocol": "Socks4",
       "country": "IN",
-      "anonymity": "Elite",
-      "speed": 2442
-    },
-    {
-      "ip": "106.15.58.163",
-      "port": 3129,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2445
-    },
-    {
-      "ip": "106.15.58.163",
-      "port": 1337,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2449
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 12000,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2452
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 6006,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2453
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8097,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2454
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 8181,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2454
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 8089,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2457
-    },
-    {
-      "ip": "123.57.213.24",
-      "port": 3539,
-      "protocol": "Https",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2461
-    },
-    {
-      "ip": "101.132.248.7",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2465
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 8888,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2466
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 6379,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2473
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 808,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2476
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 8800,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2483
-    },
-    {
-      "ip": "139.255.94.122",
-      "port": 57853,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2488
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 8888,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2490
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 32768,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2494
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 8181,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2495
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 100,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2498
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 20000,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2507
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 80,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2516
-    },
-    {
-      "ip": "114.55.168.172",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2522
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 8889,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2525
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 3129,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2525
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 9090,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2531
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 4369,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2532
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 6379,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2534
-    },
-    {
-      "ip": "101.36.104.239",
-      "port": 10808,
-      "protocol": "Socks5",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 2537
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 808,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2537
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 2020,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2538
-    },
-    {
-      "ip": "101.132.249.207",
-      "port": 8333,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2540
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 8118,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2540
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 1110,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2550
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8888,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2552
-    },
-    {
-      "ip": "103.254.57.227",
-      "port": 48293,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 2554
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2558
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 8085,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2561
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 7878,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2565
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 143,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2566
-    },
-    {
-      "ip": "106.15.137.41",
-      "port": 6006,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2569
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 7890,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2569
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 1337,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2577
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 7890,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2577
-    },
-    {
-      "ip": "119.235.50.246",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 2586
-    },
-    {
-      "ip": "101.132.249.207",
-      "port": 8008,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2594
-    },
-    {
-      "ip": "103.175.127.230",
-      "port": 60606,
-      "protocol": "Socks4",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 2604
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 1081,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2617
-    },
-    {
-      "ip": "116.212.156.72",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 2624
-    },
-    {
-      "ip": "139.224.207.73",
-      "port": 1337,
-      "protocol": "Http",
-      "country": "CN",
       "anonymity": "Elite",
       "speed": 2634
     },
     {
-      "ip": "101.132.249.207",
-      "port": 9080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2651
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 3333,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2662
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 9797,
-      "protocol": "Http, Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2674
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 80,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2685
-    },
-    {
-      "ip": "14.232.166.150",
+      "ip": "103.87.81.86",
       "port": 5678,
       "protocol": "Socks4",
-      "country": "VN",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 2690
+      "speed": 2679
     },
     {
-      "ip": "121.43.109.88",
-      "port": 8081,
+      "ip": "106.14.91.83",
+      "port": 20002,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2691
-    },
-    {
-      "ip": "121.43.109.88",
-      "port": 9797,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2692
+      "speed": 2684
     },
     {
       "ip": "106.15.137.41",
-      "port": 3129,
-      "protocol": "Http, Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2694
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 8889,
+      "port": 3128,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2703
+      "speed": 2741
     },
     {
-      "ip": "114.215.127.92",
-      "port": 9090,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2710
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 8085,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2714
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 8081,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2726
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 8888,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2737
-    },
-    {
-      "ip": "122.15.255.229",
-      "port": 60606,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 2745
-    },
-    {
-      "ip": "123.58.219.171",
-      "port": 10808,
-      "protocol": "Socks5",
-      "country": "HK",
-      "anonymity": "Elite",
-      "speed": 2747
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 8889,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2755
-    },
-    {
-      "ip": "103.197.32.205",
+      "ip": "103.143.214.77",
       "port": 5678,
       "protocol": "Socks4",
       "country": "IN",
       "anonymity": "Elite",
-      "speed": 2765
+      "speed": 2748
     },
     {
-      "ip": "103.114.97.59",
-      "port": 80,
-      "protocol": "Socks4",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 2766
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 9090,
+      "ip": "106.14.91.83",
+      "port": 8083,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2775
-    },
-    {
-      "ip": "111.68.31.134",
-      "port": 40385,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2779
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 808,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2781
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 8181,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2786
-    },
-    {
-      "ip": "106.15.137.41",
-      "port": 8085,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2792
-    },
-    {
-      "ip": "106.15.58.163",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2797
-    },
-    {
-      "ip": "101.132.248.7",
-      "port": 1337,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2813
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 6588,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2815
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 7788,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2827
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 2080,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2828
-    },
-    {
-      "ip": "116.197.129.170",
-      "port": 4145,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2840
-    },
-    {
-      "ip": "103.115.198.39",
-      "port": 5678,
-      "protocol": "Socks4",
-      "country": "PK",
-      "anonymity": "Elite",
-      "speed": 2843
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 8008,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2856
-    },
-    {
-      "ip": "101.132.249.207",
-      "port": 8097,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2862
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 9080,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2863
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 80,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2869
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 3129,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2873
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 1081,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2877
-    },
-    {
-      "ip": "115.85.86.114",
-      "port": 5678,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 2881
-    },
-    {
-      "ip": "138.94.28.234",
-      "port": 40658,
-      "protocol": "Socks4",
-      "country": "BR",
-      "anonymity": "Elite",
-      "speed": 2912
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 8182,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2912
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 9090,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2913
-    },
-    {
-      "ip": "106.14.104.220",
-      "port": 999,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2915
+      "speed": 2804
     },
     {
       "ip": "101.132.248.7",
@@ -1432,47 +384,63 @@
       "protocol": "Http, Socks4",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 2932
+      "speed": 2849
     },
     {
-      "ip": "103.185.250.136",
-      "port": 1080,
+      "ip": "103.41.32.250",
+      "port": 51951,
       "protocol": "Socks4",
-      "country": "BD",
+      "country": "IN",
+      "anonymity": "Elite",
+      "speed": 2858
+    },
+    {
+      "ip": "101.132.248.7",
+      "port": 8081,
+      "protocol": "Http",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2865
+    },
+    {
+      "ip": "106.15.137.41",
+      "port": 80,
+      "protocol": "Http, Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 2886
+    },
+    {
+      "ip": "103.74.227.130",
+      "port": 56417,
+      "protocol": "Socks4",
+      "country": "IN",
+      "anonymity": "Elite",
+      "speed": 2940
+    },
+    {
+      "ip": "101.132.248.7",
+      "port": 1337,
+      "protocol": "Http, Socks4",
+      "country": "CN",
       "anonymity": "Elite",
       "speed": 2947
     },
     {
-      "ip": "106.14.104.220",
-      "port": 10000,
-      "protocol": "Socks4",
-      "country": "CN",
+      "ip": "103.160.216.102",
+      "port": 8080,
+      "protocol": "Https",
+      "country": "IN",
       "anonymity": "Elite",
-      "speed": 2951
+      "speed": 2966
     },
     {
-      "ip": "106.14.104.220",
-      "port": 8090,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 2958
-    },
-    {
-      "ip": "123.25.116.228",
+      "ip": "103.167.156.98",
       "port": 1080,
       "protocol": "Socks4",
-      "country": "VN",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 2961
-    },
-    {
-      "ip": "1.20.254.32",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 2967
+      "speed": 2990
     },
     {
       "ip": "103.88.204.70",
@@ -1480,159 +448,175 @@
       "protocol": "Socks4",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 2975
+      "speed": 2995
     },
     {
-      "ip": "129.153.97.250",
-      "port": 9443,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 2977
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 7878,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3014
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8000,
+      "ip": "101.132.249.207",
+      "port": 8090,
       "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 3018
+      "speed": 2998
     },
     {
-      "ip": "139.224.207.73",
-      "port": 3128,
-      "protocol": "Http",
+      "ip": "106.15.137.41",
+      "port": 1337,
+      "protocol": "Socks4",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 3021
+      "speed": 3019
     },
     {
-      "ip": "149.129.226.9",
-      "port": 3129,
-      "protocol": "Http, Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3054
-    },
-    {
-      "ip": "13.215.184.250",
-      "port": 34884,
+      "ip": "103.139.246.166",
+      "port": 5678,
       "protocol": "Socks4",
-      "country": "SG",
+      "country": "IN",
       "anonymity": "Elite",
-      "speed": 3059
-    },
-    {
-      "ip": "103.58.16.106",
-      "port": 4145,
-      "protocol": "Socks4",
-      "country": "MY",
-      "anonymity": "Elite",
-      "speed": 3086
+      "speed": 3131
     },
     {
       "ip": "101.132.249.207",
       "port": 8888,
-      "protocol": "Socks4",
+      "protocol": "Http",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 3110
+      "speed": 3132
     },
     {
-      "ip": "124.248.164.36",
+      "ip": "101.132.61.121",
+      "port": 8888,
+      "protocol": "Https",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3153
+    },
+    {
+      "ip": "103.239.201.50",
+      "port": 58765,
+      "protocol": "Socks5",
+      "country": "PH",
+      "anonymity": "Elite",
+      "speed": 3165
+    },
+    {
+      "ip": "103.114.97.59",
+      "port": 80,
+      "protocol": "Socks4",
+      "country": "BD",
+      "anonymity": "Elite",
+      "speed": 3224
+    },
+    {
+      "ip": "103.185.250.136",
       "port": 1080,
       "protocol": "Socks4",
-      "country": "KH",
+      "country": "BD",
       "anonymity": "Elite",
-      "speed": 3110
+      "speed": 3280
     },
     {
-      "ip": "103.151.155.20",
-      "port": 11080,
+      "ip": "103.154.53.230",
+      "port": 1080,
       "protocol": "Socks4",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 3114
+      "speed": 3309
     },
     {
-      "ip": "149.129.226.9",
-      "port": 8082,
-      "protocol": "Http",
-      "country": "ID",
+      "ip": "103.85.103.6",
+      "port": 5678,
+      "protocol": "Socks4",
+      "country": "IN",
       "anonymity": "Elite",
-      "speed": 3115
+      "speed": 3321
     },
     {
       "ip": "106.14.91.83",
-      "port": 8087,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3125
-    },
-    {
-      "ip": "110.92.72.204",
-      "port": 8081,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3163
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 9999,
-      "protocol": "Http, Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3172
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 104,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3203
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 8443,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3210
-    },
-    {
-      "ip": "106.15.58.163",
-      "port": 81,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3240
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 6588,
-      "protocol": "Http",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3306
-    },
-    {
-      "ip": "103.197.242.106",
-      "port": 1080,
+      "port": 8080,
       "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3407
+    },
+    {
+      "ip": "101.132.252.152",
+      "port": 8080,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3426
+    },
+    {
+      "ip": "101.132.249.207",
+      "port": 6588,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3429
+    },
+    {
+      "ip": "106.14.104.220",
+      "port": 4145,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3491
+    },
+    {
+      "ip": "106.15.137.41",
+      "port": 8118,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3551
+    },
+    {
+      "ip": "103.239.52.100",
+      "port": 1080,
+      "protocol": "Socks5",
       "country": "KH",
       "anonymity": "Elite",
-      "speed": 3322
+      "speed": 3569
+    },
+    {
+      "ip": "101.132.249.207",
+      "port": 8080,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3572
+    },
+    {
+      "ip": "106.14.104.220",
+      "port": 2080,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3601
+    },
+    {
+      "ip": "103.36.11.18",
+      "port": 8199,
+      "protocol": "Socks5",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 3611
+    },
+    {
+      "ip": "103.189.63.149",
+      "port": 53053,
+      "protocol": "Socks5",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 3635
+    },
+    {
+      "ip": "106.15.137.41",
+      "port": 8081,
+      "protocol": "Socks4",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 3663
     },
     {
       "ip": "103.225.221.18",
@@ -1640,47 +624,7 @@
       "protocol": "Socks4",
       "country": "PK",
       "anonymity": "Elite",
-      "speed": 3380
-    },
-    {
-      "ip": "14.241.242.177",
-      "port": 1080,
-      "protocol": "Socks4",
-      "country": "VN",
-      "anonymity": "Elite",
-      "speed": 3381
-    },
-    {
-      "ip": "103.176.97.206",
-      "port": 8082,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3384
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 8443,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3391
-    },
-    {
-      "ip": "121.43.109.88",
-      "port": 9091,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3392
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 3128,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3410
+      "speed": 3689
     },
     {
       "ip": "106.14.91.83",
@@ -1688,311 +632,7 @@
       "protocol": "Socks4",
       "country": "CN",
       "anonymity": "Elite",
-      "speed": 3411
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 7788,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3415
-    },
-    {
-      "ip": "110.235.240.223",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 3429
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 8080,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3430
-    },
-    {
-      "ip": "139.224.207.73",
-      "port": 8080,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3434
-    },
-    {
-      "ip": "103.79.96.154",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3435
-    },
-    {
-      "ip": "13.208.246.143",
-      "port": 16421,
-      "protocol": "Socks4",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 3436
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 3129,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3437
-    },
-    {
-      "ip": "139.196.175.68",
-      "port": 3128,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3440
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 7777,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3441
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 8090,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3442
-    },
-    {
-      "ip": "120.26.52.35",
-      "port": 8000,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3451
-    },
-    {
-      "ip": "121.43.109.88",
-      "port": 100,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3457
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8123,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3458
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 1110,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3459
-    },
-    {
-      "ip": "121.43.154.123",
-      "port": 8118,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3463
-    },
-    {
-      "ip": "101.132.249.207",
-      "port": 8181,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3479
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 8090,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3510
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8081,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3526
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 9999,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3530
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 8333,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3538
-    },
-    {
-      "ip": "121.139.218.165",
-      "port": 43295,
-      "protocol": "Socks4",
-      "country": "KR",
-      "anonymity": "Elite",
-      "speed": 3544
-    },
-    {
-      "ip": "120.25.189.254",
-      "port": 8888,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3545
-    },
-    {
-      "ip": "139.224.207.73",
-      "port": 3389,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3548
-    },
-    {
-      "ip": "110.38.233.122",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "PK",
-      "anonymity": "Elite",
-      "speed": 3552
-    },
-    {
-      "ip": "103.152.238.179",
-      "port": 1080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3562
-    },
-    {
-      "ip": "106.15.58.163",
-      "port": 8118,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3565
-    },
-    {
-      "ip": "103.156.233.19",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3574
-    },
-    {
-      "ip": "139.224.195.153",
-      "port": 8118,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3581
-    },
-    {
-      "ip": "139.224.186.221",
-      "port": 8010,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3630
-    },
-    {
-      "ip": "118.69.32.171",
-      "port": 20000,
-      "protocol": "Socks5",
-      "country": "VN",
-      "anonymity": "Elite",
-      "speed": 3636
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 45,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3674
-    },
-    {
-      "ip": "101.109.245.200",
-      "port": 4153,
-      "protocol": "Socks4",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 3686
-    },
-    {
-      "ip": "101.132.252.152",
-      "port": 8008,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3710
-    },
-    {
-      "ip": "103.35.216.34",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3718
-    },
-    {
-      "ip": "120.26.104.146",
-      "port": 8008,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3807
-    },
-    {
-      "ip": "138.68.235.51",
-      "port": 80,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 3845
-    },
-    {
-      "ip": "103.102.14.33",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 3891
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 8097,
-      "protocol": "Socks4",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 3920
+      "speed": 3699
     },
     {
       "ip": "102.0.5.116",
@@ -2000,103 +640,15 @@
       "protocol": "Socks4",
       "country": "KE",
       "anonymity": "Elite",
-      "speed": 4005
+      "speed": 3818
     },
     {
-      "ip": "103.247.22.114",
-      "port": 4317,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4132
-    },
-    {
-      "ip": "103.169.53.145",
+      "ip": "106.14.104.220",
       "port": 8080,
       "protocol": "Http",
-      "country": "IN",
+      "country": "CN",
       "anonymity": "Elite",
-      "speed": 4179
-    },
-    {
-      "ip": "103.39.49.101",
-      "port": 1082,
-      "protocol": "Socks5",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4278
-    },
-    {
-      "ip": "103.146.170.252",
-      "port": 83,
-      "protocol": "Http",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 4283
-    },
-    {
-      "ip": "103.227.187.3",
-      "port": 6090,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4303
-    },
-    {
-      "ip": "102.208.166.30",
-      "port": 8082,
-      "protocol": "Http",
-      "country": "KE",
-      "anonymity": "Elite",
-      "speed": 4367
-    },
-    {
-      "ip": "103.222.255.161",
-      "port": 8055,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4370
-    },
-    {
-      "ip": "103.189.223.38",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4374
-    },
-    {
-      "ip": "103.112.139.98",
-      "port": 1080,
-      "protocol": "Socks5",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4457
-    },
-    {
-      "ip": "149.129.226.9",
-      "port": 8080,
-      "protocol": "Http, Socks5",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4493
-    },
-    {
-      "ip": "103.171.241.18",
-      "port": 1000,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4511
-    },
-    {
-      "ip": "103.166.33.56",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4522
+      "speed": 4150
     },
     {
       "ip": "103.11.193.67",
@@ -2104,503 +656,135 @@
       "protocol": "Http",
       "country": "MN",
       "anonymity": "Elite",
-      "speed": 4536
+      "speed": 4207
     },
     {
-      "ip": "103.229.164.178",
-      "port": 3128,
+      "ip": "103.195.142.250",
+      "port": 8180,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 4547
+      "speed": 4232
     },
     {
-      "ip": "103.122.66.221",
+      "ip": "103.248.47.230",
+      "port": 1080,
+      "protocol": "Socks5",
+      "country": "AU",
+      "anonymity": "Elite",
+      "speed": 4434
+    },
+    {
+      "ip": "103.76.149.140",
+      "port": 1080,
+      "protocol": "Socks5",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 4453
+    },
+    {
+      "ip": "103.165.157.241",
+      "port": 8090,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 4520
+    },
+    {
+      "ip": "103.39.51.157",
+      "port": 1080,
+      "protocol": "Https",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 4585
+    },
+    {
+      "ip": "103.120.76.34",
+      "port": 8085,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 4685
+    },
+    {
+      "ip": "103.217.216.94",
       "port": 8080,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 4555
+      "speed": 4736
     },
     {
-      "ip": "103.156.75.243",
-      "port": 3125,
-      "protocol": "Http",
+      "ip": "103.158.210.21",
+      "port": 8090,
+      "protocol": "Https",
+      "country": "BD",
+      "anonymity": "Elite",
+      "speed": 4779
+    },
+    {
+      "ip": "103.244.107.106",
+      "port": 1080,
+      "protocol": "Socks4",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 4577
+      "speed": 4796
     },
     {
-      "ip": "101.36.112.205",
-      "port": 1081,
-      "protocol": "Https, Socks4",
-      "country": "HK",
-      "anonymity": "Elite",
-      "speed": 4611
-    },
-    {
-      "ip": "103.169.254.45",
-      "port": 6080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4663
-    },
-    {
-      "ip": "103.247.22.57",
-      "port": 2022,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4669
-    },
-    {
-      "ip": "103.124.97.12",
+      "ip": "103.154.146.74",
       "port": 8080,
-      "protocol": "Http",
-      "country": "NP",
-      "anonymity": "Elite",
-      "speed": 4697
-    },
-    {
-      "ip": "1.10.248.249",
-      "port": 80,
-      "protocol": "Https",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 4751
-    },
-    {
-      "ip": "115.178.53.114",
-      "port": 8080,
-      "protocol": "Https",
+      "protocol": "Http, Https",
       "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4767
-    },
-    {
-      "ip": "102.66.104.162",
-      "port": 8865,
-      "protocol": "Https",
-      "country": "ZA",
-      "anonymity": "Elite",
-      "speed": 4772
-    },
-    {
-      "ip": "103.156.75.215",
-      "port": 9980,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4797
-    },
-    {
-      "ip": "103.238.232.70",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4818
-    },
-    {
-      "ip": "103.143.8.126",
-      "port": 8089,
-      "protocol": "Https",
-      "country": "IN",
       "anonymity": "Elite",
       "speed": 4832
     },
     {
-      "ip": "103.242.105.31",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4895
-    },
-    {
-      "ip": "103.106.112.166",
-      "port": 1234,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 4907
-    },
-    {
-      "ip": "116.204.166.148",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "PK",
-      "anonymity": "Elite",
-      "speed": 4927
-    },
-    {
-      "ip": "114.249.221.157",
-      "port": 8888,
-      "protocol": "Https",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 4957
-    },
-    {
-      "ip": "103.48.71.34",
-      "port": 82,
-      "protocol": "Https",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 4961
-    },
-    {
-      "ip": "103.75.54.230",
+      "ip": "103.119.101.59",
       "port": 8080,
       "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5013
-    },
-    {
-      "ip": "103.122.142.174",
-      "port": 8080,
-      "protocol": "Https",
       "country": "BD",
       "anonymity": "Elite",
-      "speed": 5024
+      "speed": 4913
     },
     {
-      "ip": "103.155.130.94",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 5024
-    },
-    {
-      "ip": "13.233.172.115",
-      "port": 39760,
-      "protocol": "Socks4",
-      "country": "IN",
-      "anonymity": "Elite",
-      "speed": 5034
-    },
-    {
-      "ip": "111.196.24.150",
-      "port": 8888,
-      "protocol": "Https",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 5052
-    },
-    {
-      "ip": "103.44.19.220",
-      "port": 3127,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5068
-    },
-    {
-      "ip": "103.125.174.83",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5086
-    },
-    {
-      "ip": "103.184.54.7",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5166
-    },
-    {
-      "ip": "103.122.64.117",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5173
-    },
-    {
-      "ip": "103.120.76.50",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5174
-    },
-    {
-      "ip": "103.154.77.204",
-      "port": 1111,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5177
-    },
-    {
-      "ip": "103.18.77.101",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5180
-    },
-    {
-      "ip": "138.117.231.133",
-      "port": 999,
-      "protocol": "Https",
-      "country": "GT",
-      "anonymity": "Elite",
-      "speed": 5190
-    },
-    {
-      "ip": "103.188.169.93",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5211
-    },
-    {
-      "ip": "103.242.104.213",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5224
-    },
-    {
-      "ip": "131.196.13.233",
-      "port": 999,
-      "protocol": "Https",
-      "country": "EC",
-      "anonymity": "Elite",
-      "speed": 5234
-    },
-    {
-      "ip": "103.4.76.242",
-      "port": 1111,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5262
-    },
-    {
-      "ip": "103.187.86.34",
-      "port": 8182,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5267
-    },
-    {
-      "ip": "110.93.218.62",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "PK",
-      "anonymity": "Elite",
-      "speed": 5275
-    },
-    {
-      "ip": "125.25.167.202",
-      "port": 80,
-      "protocol": "Http",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 5278
-    },
-    {
-      "ip": "103.160.205.244",
+      "ip": "103.39.70.252",
       "port": 8181,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5302
-    },
-    {
-      "ip": "117.18.16.73",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5346
-    },
-    {
-      "ip": "103.143.197.90",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5354
-    },
-    {
-      "ip": "104.248.151.220",
-      "port": 57554,
-      "protocol": "Socks4",
-      "country": "SG",
-      "anonymity": "Elite",
-      "speed": 5362
-    },
-    {
-      "ip": "114.130.175.18",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "BD",
-      "anonymity": "Elite",
-      "speed": 5363
-    },
-    {
-      "ip": "103.245.16.133",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5367
-    },
-    {
-      "ip": "103.133.24.75",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5367
-    },
-    {
-      "ip": "114.9.55.102",
-      "port": 1111,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5376
-    },
-    {
-      "ip": "103.156.15.105",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5378
-    },
-    {
-      "ip": "120.28.216.197",
-      "port": 8082,
-      "protocol": "Http",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 5378
-    },
-    {
-      "ip": "103.184.54.33",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5414
-    },
-    {
-      "ip": "109.230.83.178",
-      "port": 5060,
-      "protocol": "Https",
-      "country": "IR",
-      "anonymity": "Elite",
-      "speed": 5428
-    },
-    {
-      "ip": "103.172.42.129",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5457
-    },
-    {
-      "ip": "103.176.97.108",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5474
-    },
-    {
-      "ip": "123.253.136.159",
-      "port": 1256,
-      "protocol": "Https",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 5491
-    },
-    {
-      "ip": "103.173.140.133",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5501
-    },
-    {
-      "ip": "103.171.240.170",
-      "port": 8090,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5508
-    },
-    {
-      "ip": "143.198.135.176",
-      "port": 80,
-      "protocol": "Http",
-      "country": "US",
-      "anonymity": "Elite",
-      "speed": 5529
-    },
-    {
-      "ip": "103.139.98.69",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5532
+      "speed": 4942
     },
     {
       "ip": "103.199.117.121",
       "port": 7777,
+      "protocol": "Http, Https",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 4960
+    },
+    {
+      "ip": "103.176.97.113",
+      "port": 8082,
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5536
+      "speed": 4961
     },
     {
-      "ip": "14.241.133.207",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "VN",
-      "anonymity": "Elite",
-      "speed": 5541
-    },
-    {
-      "ip": "103.179.252.229",
-      "port": 1111,
+      "ip": "103.46.186.17",
+      "port": 8090,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5584
+      "speed": 5002
     },
     {
-      "ip": "103.156.17.35",
-      "port": 8181,
-      "protocol": "Http",
-      "country": "ID",
+      "ip": "106.14.104.220",
+      "port": 9098,
+      "protocol": "Socks5",
+      "country": "CN",
       "anonymity": "Elite",
-      "speed": 5600
-    },
-    {
-      "ip": "106.0.168.138",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 5622
+      "speed": 5013
     },
     {
       "ip": "103.19.228.4",
@@ -2608,239 +792,71 @@
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5627
+      "speed": 5578
     },
     {
-      "ip": "113.192.48.219",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5658
-    },
-    {
-      "ip": "114.9.29.166",
-      "port": 8080,
+      "ip": "103.148.39.38",
+      "port": 83,
       "protocol": "Http",
-      "country": "ID",
+      "country": "IN",
       "anonymity": "Elite",
-      "speed": 5666
+      "speed": 5586
     },
     {
-      "ip": "103.227.187.11",
-      "port": 6090,
+      "ip": "103.48.69.70",
+      "port": 83,
       "protocol": "Http",
-      "country": "ID",
+      "country": "IN",
       "anonymity": "Elite",
-      "speed": 5675
+      "speed": 5644
     },
     {
-      "ip": "103.171.241.14",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5696
-    },
-    {
-      "ip": "103.125.18.74",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5699
-    },
-    {
-      "ip": "103.69.106.158",
-      "port": 8181,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5716
-    },
-    {
-      "ip": "103.136.170.55",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5734
-    },
-    {
-      "ip": "103.173.230.250",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5769
-    },
-    {
-      "ip": "103.146.38.107",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5771
-    },
-    {
-      "ip": "110.74.195.34",
-      "port": 25,
-      "protocol": "Http",
-      "country": "KH",
-      "anonymity": "Elite",
-      "speed": 5773
-    },
-    {
-      "ip": "103.103.193.194",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5780
-    },
-    {
-      "ip": "103.151.226.246",
-      "port": 3125,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5784
-    },
-    {
-      "ip": "103.134.245.127",
+      "ip": "103.175.202.165",
       "port": 8090,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5826
-    },
-    {
-      "ip": "103.156.17.253",
-      "port": 8085,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5836
+      "speed": 5654
     },
     {
-      "ip": "133.232.89.179",
-      "port": 80,
-      "protocol": "Http",
-      "country": "JP",
-      "anonymity": "Elite",
-      "speed": 5867
-    },
-    {
-      "ip": "103.82.246.75",
-      "port": 6080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5896
-    },
-    {
-      "ip": "103.112.44.197",
-      "port": 8085,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5915
-    },
-    {
-      "ip": "103.247.23.202",
+      "ip": "103.177.177.250",
       "port": 8080,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5921
+      "speed": 5731
     },
     {
-      "ip": "103.79.183.109",
+      "ip": "103.191.251.197",
       "port": 8080,
       "protocol": "Https",
-      "country": "BD",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 5931
+      "speed": 5752
     },
     {
-      "ip": "103.18.205.162",
-      "port": 8080,
+      "ip": "102.165.120.111",
+      "port": 3128,
+      "protocol": "Http",
+      "country": "ZA",
+      "anonymity": "Elite",
+      "speed": 5884
+    },
+    {
+      "ip": "103.4.76.242",
+      "port": 1111,
       "protocol": "Https",
-      "country": "AU",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 5932
+      "speed": 5891
     },
     {
-      "ip": "1.20.101.22",
-      "port": 80,
-      "protocol": "Https",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 5943
-    },
-    {
-      "ip": "101.109.119.24",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 5944
-    },
-    {
-      "ip": "115.147.39.121",
+      "ip": "103.156.17.35",
       "port": 8181,
       "protocol": "Http",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 5953
-    },
-    {
-      "ip": "103.145.34.133",
-      "port": 1111,
-      "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 5957
-    },
-    {
-      "ip": "102.0.16.24",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "KE",
-      "anonymity": "Elite",
-      "speed": 5964
-    },
-    {
-      "ip": "103.167.23.138",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5969
-    },
-    {
-      "ip": "115.147.32.198",
-      "port": 8082,
-      "protocol": "Https",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 5987
-    },
-    {
-      "ip": "103.133.25.247",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5992
-    },
-    {
-      "ip": "103.156.15.55",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 5998
+      "speed": 5907
     },
     {
       "ip": "102.38.13.9",
@@ -2848,47 +864,47 @@
       "protocol": "Https",
       "country": "LY",
       "anonymity": "Elite",
-      "speed": 6031
+      "speed": 5934
     },
     {
-      "ip": "103.175.238.193",
-      "port": 8082,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6037
-    },
-    {
-      "ip": "103.189.254.18",
+      "ip": "103.156.233.57",
       "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6044
-    },
-    {
-      "ip": "103.187.226.52",
-      "port": 8082,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6072
+      "speed": 5939
     },
     {
-      "ip": "118.69.183.149",
-      "port": 8080,
+      "ip": "103.156.217.101",
+      "port": 1111,
       "protocol": "Https",
-      "country": "VN",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 6078
+      "speed": 5988
     },
     {
-      "ip": "103.101.216.70",
+      "ip": "103.208.103.30",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 6001
+    },
+    {
+      "ip": "103.48.68.66",
+      "port": 83,
+      "protocol": "Http",
+      "country": "IN",
+      "anonymity": "Elite",
+      "speed": 6006
+    },
+    {
+      "ip": "103.164.229.149",
       "port": 8080,
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6097
+      "speed": 6025
     },
     {
       "ip": "103.139.98.118",
@@ -2896,271 +912,79 @@
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6099
+      "speed": 6059
     },
     {
-      "ip": "103.188.33.74",
-      "port": 8085,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6126
-    },
-    {
-      "ip": "144.79.228.174",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "",
-      "anonymity": "Elite",
-      "speed": 6176
-    },
-    {
-      "ip": "103.217.179.216",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "PK",
-      "anonymity": "Elite",
-      "speed": 6185
-    },
-    {
-      "ip": "103.169.130.130",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6255
-    },
-    {
-      "ip": "113.192.31.79",
-      "port": 8099,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6267
-    },
-    {
-      "ip": "103.224.65.82",
+      "ip": "103.133.25.247",
       "port": 8080,
       "protocol": "Http",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6316
+      "speed": 6074
     },
     {
-      "ip": "103.231.236.217",
-      "port": 8182,
+      "ip": "103.157.78.117",
+      "port": 7777,
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6337
+      "speed": 6075
     },
     {
-      "ip": "122.3.103.17",
-      "port": 8082,
-      "protocol": "Https",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 6344
-    },
-    {
-      "ip": "103.175.237.234",
-      "port": 3128,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6347
-    },
-    {
-      "ip": "103.172.120.188",
-      "port": 8989,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6388
-    },
-    {
-      "ip": "106.14.91.83",
-      "port": 34567,
-      "protocol": "Socks5",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 6417
-    },
-    {
-      "ip": "114.215.127.92",
-      "port": 8090,
-      "protocol": "Socks5",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 6419
-    },
-    {
-      "ip": "103.48.68.110",
-      "port": 83,
+      "ip": "103.171.12.2",
+      "port": 8080,
       "protocol": "Https",
       "country": "IN",
       "anonymity": "Elite",
-      "speed": 6435
+      "speed": 6129
     },
     {
-      "ip": "103.98.117.26",
+      "ip": "103.217.108.231",
       "port": 8080,
+      "protocol": "Https",
+      "country": "BD",
+      "anonymity": "Elite",
+      "speed": 6144
+    },
+    {
+      "ip": "103.154.231.123",
+      "port": 8090,
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6437
-    },
-    {
-      "ip": "115.178.50.122",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6442
-    },
-    {
-      "ip": "121.43.109.88",
-      "port": 8899,
-      "protocol": "Socks5",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 6447
-    },
-    {
-      "ip": "103.80.99.164",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6477
-    },
-    {
-      "ip": "103.181.255.69",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6481
-    },
-    {
-      "ip": "103.167.68.84",
-      "port": 8080,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6487
+      "speed": 6243
     },
     {
       "ip": "103.187.86.10",
       "port": 8080,
-      "protocol": "Https",
+      "protocol": "Http, Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 6510
+      "speed": 6264
     },
     {
-      "ip": "114.215.127.92",
-      "port": 7890,
-      "protocol": "Socks5",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 6527
-    },
-    {
-      "ip": "124.105.39.244",
-      "port": 8081,
-      "protocol": "Http",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 6530
-    },
-    {
-      "ip": "103.179.218.7",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6537
-    },
-    {
-      "ip": "120.79.217.196",
-      "port": 8008,
-      "protocol": "Socks5",
-      "country": "CN",
-      "anonymity": "Elite",
-      "speed": 6605
-    },
-    {
-      "ip": "103.251.153.75",
-      "port": 8282,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6624
-    },
-    {
-      "ip": "119.93.139.196",
+      "ip": "103.155.130.134",
       "port": 8082,
       "protocol": "Https",
-      "country": "PH",
-      "anonymity": "Elite",
-      "speed": 6627
-    },
-    {
-      "ip": "103.191.196.211",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6769
-    },
-    {
-      "ip": "103.75.54.174",
-      "port": 8899,
-      "protocol": "Http",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6816
-    },
-    {
-      "ip": "103.179.218.5",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6834
-    },
-    {
-      "ip": "103.22.99.95",
-      "port": 1111,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6914
-    },
-    {
-      "ip": "139.255.5.98",
-      "port": 443,
-      "protocol": "Https",
-      "country": "ID",
-      "anonymity": "Elite",
-      "speed": 6989
-    },
-    {
-      "ip": "1.1.189.58",
-      "port": 8080,
-      "protocol": "Https",
-      "country": "TH",
-      "anonymity": "Elite",
-      "speed": 7021
-    },
-    {
-      "ip": "13.203.215.158",
-      "port": 3128,
-      "protocol": "Http",
       "country": "IN",
       "anonymity": "Elite",
-      "speed": 7187
+      "speed": 6281
+    },
+    {
+      "ip": "103.238.232.114",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 6292
+    },
+    {
+      "ip": "103.163.231.106",
+      "port": 3127,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 6421
     },
     {
       "ip": "103.130.61.61",
@@ -3168,23 +992,55 @@
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 7327
+      "speed": 6516
     },
     {
-      "ip": "103.148.45.175",
+      "ip": "103.156.248.53",
       "port": 8080,
       "protocol": "Https",
       "country": "ID",
       "anonymity": "Elite",
-      "speed": 7590
+      "speed": 6652
     },
     {
-      "ip": "107.173.41.13",
-      "port": 3128,
+      "ip": "103.164.223.51",
+      "port": 8080,
       "protocol": "Http",
-      "country": "US",
+      "country": "ID",
       "anonymity": "Elite",
-      "speed": 10209
+      "speed": 6684
+    },
+    {
+      "ip": "101.132.252.152",
+      "port": 8118,
+      "protocol": "Socks5",
+      "country": "CN",
+      "anonymity": "Elite",
+      "speed": 6743
+    },
+    {
+      "ip": "103.162.16.109",
+      "port": 8080,
+      "protocol": "Http",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 6787
+    },
+    {
+      "ip": "102.220.13.208",
+      "port": 8080,
+      "protocol": "Https",
+      "country": "KE",
+      "anonymity": "Elite",
+      "speed": 7004
+    },
+    {
+      "ip": "103.82.246.21",
+      "port": 6080,
+      "protocol": "Https",
+      "country": "ID",
+      "anonymity": "Elite",
+      "speed": 7338
     },
     {
       "ip": "208.102.51.6",
